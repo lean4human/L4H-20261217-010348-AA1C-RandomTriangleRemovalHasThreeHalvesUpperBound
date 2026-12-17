@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010348-AA1C-RandomTriangleRemovalHasThreeHalvesUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d4929a6687423cdfbbd19e35297261eea302fbbb159cf3049028c19c687d24d0",
+      "source": {
+        "revision": "6a8e0784322e0acd224c8d28bb5f8495b91be7c1",
+        "path": "README.md",
+        "sha256": "3a470dc48b882630724b763360086e56a2d41753337ae1409c691752b8a55566",
+        "authors": [
+          "Béla Bollobás",
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems 1155, problem statement, second quantitative question, the final clause beginning “and that” and ending “almost surely?”.",
+        "prior_credit": "Bohman, Frieze and Lubetzky, Random triangle removal (2015), Theorem 1, proved the three-halves exponent up to a term tending to zero, with probability tending to one. The theorem gives bounds with arbitrarily small fixed losses in the exponent."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $f(n)\\ll n^{3/2}$ hold asymptotically almost surely? In other words, is there a fixed constant $C>0$ such that\n\n$$\\lim_{n\\to\\infty}\\mathbb{P}\\bigl(f(n)\\le C\\,n^{3/2}\\bigr)=1\\,?$$",
+          "title": "High-Probability Bound on the Remaining Edge Count in Random Triangle Removal",
+          "value": "A proof would give a single constant for the upper bound as its probability tends to one along the finite graph laws."
+        },
+        "zh": {
+          "statement": "$f(n)\\ll n^{3/2}$ 是否渐近几乎必然成立？也就是说，是否存在固定常数 $C>0$，使得\n\n$$\\lim_{n\\to\\infty}\\mathbb{P}\\bigl(f(n)\\le C\\,n^{3/2}\\bigr)=1\\,?$$",
+          "title": "随机删三角形后剩余边数的高概率上界",
+          "value": "若成立，就能用同一个固定常数给出剩余边数的上界，且随顶点数增大，上界成立的概率趋于一。"
+        }
+      }
+    }
+  }
 }
